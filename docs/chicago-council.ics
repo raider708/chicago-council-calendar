@@ -305,9 +305,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:64546a00-58ef-f111-84e9-001dd80b58e5@chicityclerkelms.chicago.gov
-DTSTAMP:20261208T151002Z
-LAST-MODIFIED:20261208T151002Z
-SEQUENCE:3648430
+DTSTAMP:20261209T190502Z
+LAST-MODIFIED:20261209T190502Z
+SEQUENCE:3650105
 DTSTART:20261210T163000Z
 DTEND:20261210T183000Z
 SUMMARY:Committee on Housing and Real Estate
@@ -316,11 +316,12 @@ LOCATION:201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chicago\
 DESCRIPTION:Status: Scheduled & Published\nVotes Will Be Taken. Written Pub
  lic Comment Deadline: December 9\, 2026\, 5:00 PM\nAgenda: https://occprod
  storagev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/d163db6b-e8
- ec-4c86-a4a6-96e993f54198.pdf\nNotice: https://occprodstoragev1.blob.core.
- usgovcloudapi.net/meetingattachmentspublic/5560e168-3f55-4324-9436-02c315b
- 12d0e.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?meeti
- ngId=64546A00-58EF-F111-84E9-001DD80B58E5\nLast published by Clerk: 2026-1
- 2-08 15:10 UTC
+ ec-4c86-a4a6-96e993f54198.pdf\nAgenda: https://occprodstoragev1.blob.core.
+ usgovcloudapi.net/meetingattachmentspublic/b7514dbd-50c5-4077-8a70-0e1badd
+ 5eb3e.pdf\nNotice: https://occprodstoragev1.blob.core.usgovcloudapi.net/me
+ etingattachmentspublic/5560e168-3f55-4324-9436-02c315b12d0e.pdf\nClerk pag
+ e: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=64546A00-58EF-F
+ 111-84E9-001DD80B58E5\nLast published by Clerk: 2026-12-09 19:05 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=64546A00-58EF-F
  111-84E9-001DD80B58E5
 STATUS:CONFIRMED
@@ -411,23 +412,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5d0b2052-6eee-f111-84e9-001dd80aa3cc@chicityclerkelms.chicago.gov
-DTSTAMP:20261204T210016Z
-LAST-MODIFIED:20261204T210016Z
-SEQUENCE:3643020
+DTSTAMP:20261209T195502Z
+LAST-MODIFIED:20261209T195502Z
+SEQUENCE:3650155
 DTSTART:20261217T160000Z
 DTEND:20261217T180000Z
-SUMMARY:Committee on Transportation and Public Way
+SUMMARY:CANCELLED: Committee on Transportation and Public Way
 LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
-DESCRIPTION:Status: Scheduled & Published\nWritten Public Comments Deadline
- : December 15\, 2026 at 10:00 AM\nNotice: https://occprodstoragev1.blob.co
- re.usgovcloudapi.net/meetingattachmentspublic/3117303c-6fee-f111-84e9-001d
- d80efcf5.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?me
- etingId=5D0B2052-6EEE-F111-84E9-001DD80AA3CC\nLast published by Clerk: 202
- 6-12-04 21:00 UTC
+DESCRIPTION:Status: Cancelled\nWritten Public Comments Deadline: December 1
+ 5\, 2026 at 10:00 AM\nNotice: https://occprodstoragev1.blob.core.usgovclou
+ dapi.net/meetingattachmentspublic/58efcbe1-09f4-f111-84e9-001dd800cf87.pdf
+ \nNotice: https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingatta
+ chmentspublic/3117303c-6fee-f111-84e9-001dd80efcf5.pdf\nClerk page: https:
+ //chicityclerkelms.chicago.gov/Meeting/?meetingId=5D0B2052-6EEE-F111-84E9-
+ 001DD80AA3CC\nLast published by Clerk: 2026-12-09 19:55 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5D0B2052-6EEE-F
  111-84E9-001DD80AA3CC
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

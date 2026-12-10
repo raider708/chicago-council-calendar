@@ -237,9 +237,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:898baf5a-97c8-f111-aaae-001dd803847b@chicityclerkelms.chicago.gov
-DTSTAMP:20261208T202501Z
-LAST-MODIFIED:20261208T202501Z
-SEQUENCE:3648745
+DTSTAMP:20261210T154535Z
+LAST-MODIFIED:20261210T154535Z
+SEQUENCE:3651345
 DTSTART:20261208T160000Z
 DTEND:20261208T200000Z
 SUMMARY:City Council
@@ -251,7 +251,7 @@ DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
  dapi.net/meetingattachmentspublic/e3cbd390-4ad8-477f-8253-19e193a0e00f.pdf
  \nVideo: https://vimeo.com/manage/videos/1253344851\nClerk page: https://c
  hicityclerkelms.chicago.gov/Meeting/?meetingId=898BAF5A-97C8-F111-AAAE-001
- DD803847B\nLast published by Clerk: 2026-12-08 20:25 UTC
+ DD803847B\nLast published by Clerk: 2026-12-10 15:45 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=898BAF5A-97C8-F
  111-AAAE-001DD803847B
 STATUS:CONFIRMED
@@ -280,24 +280,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0220def4-dde1-f111-84ea-001dd80aa3cc@chicityclerkelms.chicago.gov
-DTSTAMP:20261208T155002Z
-LAST-MODIFIED:20261208T155002Z
-SEQUENCE:3648470
+DTSTAMP:20261210T183503Z
+LAST-MODIFIED:20261210T183503Z
+SEQUENCE:3651515
 DTSTART:20261210T160000Z
 DTEND:20261210T180000Z
 SUMMARY:Committee on Public Safety
 LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 DESCRIPTION:Status: Scheduled & Published\nChange of Times Only to 10:00 AM
- \nSubject Matter Hearing and Committee Meeting.  \nPublic Comment Deadline
- :  December 9\, 2026\,  10:00 AM\nAgenda: https://occprodstoragev1.blob.co
- re.usgovcloudapi.net/meetingattachmentspublic/8d7f0599-d1d8-48dc-9e50-341f
- 702eff73.pdf\nNotice: https://occprodstoragev1.blob.core.usgovcloudapi.net
- /meetingattachmentspublic/929ef164-f717-49dc-b887-fca3a7219b65.pdf\nNotice
- : https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentsp
- ublic/a565dac5-f680-40ba-8aea-3a2d3193338c.pdf\nClerk page: https://chicit
- yclerkelms.chicago.gov/Meeting/?meetingId=0220DEF4-DDE1-F111-84EA-001DD80A
- A3CC\nLast published by Clerk: 2026-12-08 15:50 UTC
+ \nSubject Matter Hearing and Committee Meeting.  \nWritten Public Comment 
+ Deadline:  December 9\, 2026\, 10:00 AM\nAgenda: https://occprodstoragev1.
+ blob.core.usgovcloudapi.net/meetingattachmentspublic/8d7f0599-d1d8-48dc-9e
+ 50-341f702eff73.pdf\nNotice: https://occprodstoragev1.blob.core.usgovcloud
+ api.net/meetingattachmentspublic/929ef164-f717-49dc-b887-fca3a7219b65.pdf\
+ nNotice: https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattac
+ hmentspublic/a565dac5-f680-40ba-8aea-3a2d3193338c.pdf\nVideo: https://vime
+ o.com/manage/videos/1253704632\nClerk page: https://chicityclerkelms.chica
+ go.gov/Meeting/?meetingId=0220DEF4-DDE1-F111-84EA-001DD80AA3CC\nLast publi
+ shed by Clerk: 2026-12-10 18:35 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=0220DEF4-DDE1-F
  111-84EA-001DD80AA3CC
 STATUS:CONFIRMED
@@ -305,9 +306,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:64546a00-58ef-f111-84e9-001dd80b58e5@chicityclerkelms.chicago.gov
-DTSTAMP:20261209T190502Z
-LAST-MODIFIED:20261209T190502Z
-SEQUENCE:3650105
+DTSTAMP:20261210T191502Z
+LAST-MODIFIED:20261210T191502Z
+SEQUENCE:3651555
 DTSTART:20261210T163000Z
 DTEND:20261210T183000Z
 SUMMARY:Committee on Housing and Real Estate
@@ -319,9 +320,10 @@ DESCRIPTION:Status: Scheduled & Published\nVotes Will Be Taken. Written Pub
  ec-4c86-a4a6-96e993f54198.pdf\nAgenda: https://occprodstoragev1.blob.core.
  usgovcloudapi.net/meetingattachmentspublic/b7514dbd-50c5-4077-8a70-0e1badd
  5eb3e.pdf\nNotice: https://occprodstoragev1.blob.core.usgovcloudapi.net/me
- etingattachmentspublic/5560e168-3f55-4324-9436-02c315b12d0e.pdf\nClerk pag
- e: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=64546A00-58EF-F
- 111-84E9-001DD80B58E5\nLast published by Clerk: 2026-12-09 19:05 UTC
+ etingattachmentspublic/5560e168-3f55-4324-9436-02c315b12d0e.pdf\nVideo: ht
+ tps://vimeo.com/manage/videos/1253368974\nClerk page: https://chicityclerk
+ elms.chicago.gov/Meeting/?meetingId=64546A00-58EF-F111-84E9-001DD80B58E5\n
+ Last published by Clerk: 2026-12-10 19:15 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=64546A00-58EF-F
  111-84E9-001DD80B58E5
 STATUS:CONFIRMED
@@ -329,20 +331,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de8de804-76df-f111-84ea-001dd80efcf5@chicityclerkelms.chicago.gov
-DTSTAMP:20261201T214001Z
-LAST-MODIFIED:20261201T214001Z
-SEQUENCE:3638740
+DTSTAMP:20261210T151001Z
+LAST-MODIFIED:20261210T151001Z
+SEQUENCE:3651310
 DTSTART:20261214T160000Z
 DTEND:20261214T180000Z
 SUMMARY:Committee on Finance
 LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 DESCRIPTION:Status: Scheduled & Published\nWritten Public Comment Deadline:
-  December 11\, 2026\, 10:00 AM\nNotice: https://occprodstoragev1.blob.core
- .usgovcloudapi.net/meetingattachmentspublic/c360ea18-76df-f111-84ea-001dd8
- 0fdad3.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?meet
- ingId=DE8DE804-76DF-F111-84EA-001DD80EFCF5\nLast published by Clerk: 2026-
- 12-01 21:40 UTC
+  December 11\, 2026\, 10:00 AM\nAgenda: https://occprodstoragev1.blob.core
+ .usgovcloudapi.net/meetingattachmentspublic/2d6966b2-e87a-4a21-8989-4ac304
+ 0f53df.pdf\nNotice: https://occprodstoragev1.blob.core.usgovcloudapi.net/m
+ eetingattachmentspublic/c360ea18-76df-f111-84ea-001dd80fdad3.pdf\nClerk pa
+ ge: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=DE8DE804-76DF-
+ F111-84EA-001DD80EFCF5\nLast published by Clerk: 2026-12-10 15:10 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=DE8DE804-76DF-F
  111-84EA-001DD80EFCF5
 STATUS:CONFIRMED
@@ -350,20 +353,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e47d115d-3de4-f111-84ea-001dd80aa3cc@chicityclerkelms.chicago.gov
-DTSTAMP:20261201T213507Z
-LAST-MODIFIED:20261201T213507Z
-SEQUENCE:3638735
+DTSTAMP:20261210T180011Z
+LAST-MODIFIED:20261210T180011Z
+SEQUENCE:3651480
 DTSTART:20261215T160000Z
 DTEND:20261215T180000Z
 SUMMARY:Committee on Zoning\, Landmarks and Building Standards
 LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 DESCRIPTION:Status: Scheduled & Published\nWritten Public Comment Deadline:
-  December 14\, 2026\, 8:00 AM\nNotice: https://occprodstoragev1.blob.core.
- usgovcloudapi.net/meetingattachmentspublic/09fa7693-da96-444e-8a4a-9fb6d4c
- e2dcc.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?meeti
- ngId=E47D115D-3DE4-F111-84EA-001DD80AA3CC\nLast published by Clerk: 2026-1
- 2-01 21:35 UTC
+  December 14\, 2026\, 8:00 AM\nAgenda: https://occprodstoragev1.blob.core.
+ usgovcloudapi.net/meetingattachmentspublic/d6846e4b-7588-47c0-bcb8-6d42462
+ 57dfa.pdf\nNotice: https://occprodstoragev1.blob.core.usgovcloudapi.net/me
+ etingattachmentspublic/09fa7693-da96-444e-8a4a-9fb6d4ce2dcc.pdf\nClerk pag
+ e: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E47D115D-3DE4-F
+ 111-84EA-001DD80AA3CC\nLast published by Clerk: 2026-12-10 18:00 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E47D115D-3DE4-F
  111-84EA-001DD80AA3CC
 STATUS:CONFIRMED
@@ -371,9 +375,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:983c0ad7-64ef-f111-84e9-001dd80aa3cc@chicityclerkelms.chicago.gov
-DTSTAMP:20261207T142503Z
-LAST-MODIFIED:20261207T142503Z
-SEQUENCE:3646945
+DTSTAMP:20261210T145502Z
+LAST-MODIFIED:20261210T145502Z
+SEQUENCE:3651295
 DTSTART:20261215T163000Z
 DTEND:20261215T183000Z
 SUMMARY:Committee on Workforce Development
@@ -383,10 +387,32 @@ DESCRIPTION:Status: Scheduled & Published\nWritten Public Comment Deadline:
   December 14th at 10:30 AM\nNotice: https://occprodstoragev1.blob.core.usg
  ovcloudapi.net/meetingattachmentspublic/f6f631d4-05bb-42b0-962f-3543c3f84a
  3a.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?meetingI
- d=983C0AD7-64EF-F111-84E9-001DD80AA3CC\nLast published by Clerk: 2026-12-0
- 7 14:25 UTC
+ d=983C0AD7-64EF-F111-84E9-001DD80AA3CC\nLast published by Clerk: 2026-12-1
+ 0 14:55 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=983C0AD7-64EF-F
  111-84E9-001DD80AA3CC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:66ac58dc-bef4-f111-84eb-001dd803894a@chicityclerkelms.chicago.gov
+DTSTAMP:20261210T182006Z
+LAST-MODIFIED:20261210T182006Z
+SEQUENCE:3651500
+DTSTART:20261215T190000Z
+DTEND:20261215T210000Z
+SUMMARY:Committee on License and Consumer Protection
+LOCATION:201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chicago\
+ , IL 60602
+DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
+ .blob.core.usgovcloudapi.net/meetingattachmentspublic/8694d0c8-bff4-f111-8
+ 4eb-001dd803894a.pdf\nAgenda: https://occprodstoragev1.blob.core.usgovclou
+ dapi.net/meetingattachmentspublic/843ba0cb-c5f4-f111-84eb-001dd80b58e5.pdf
+ \nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=66AC
+ 58DC-BEF4-F111-84EB-001DD803894A\nLast published by Clerk: 2026-12-10 18:2
+ 0 UTC
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=66AC58DC-BEF4-F
+ 111-84EB-001DD803894A
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

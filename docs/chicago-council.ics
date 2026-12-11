@@ -280,9 +280,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0220def4-dde1-f111-84ea-001dd80aa3cc@chicityclerkelms.chicago.gov
-DTSTAMP:20261210T183503Z
-LAST-MODIFIED:20261210T183503Z
-SEQUENCE:3651515
+DTSTAMP:20261210T220507Z
+LAST-MODIFIED:20261210T220507Z
+SEQUENCE:3651725
 DTSTART:20261210T160000Z
 DTEND:20261210T180000Z
 SUMMARY:Committee on Public Safety
@@ -294,11 +294,13 @@ DESCRIPTION:Status: Scheduled & Published\nChange of Times Only to 10:00 AM
  blob.core.usgovcloudapi.net/meetingattachmentspublic/8d7f0599-d1d8-48dc-9e
  50-341f702eff73.pdf\nNotice: https://occprodstoragev1.blob.core.usgovcloud
  api.net/meetingattachmentspublic/929ef164-f717-49dc-b887-fca3a7219b65.pdf\
- nNotice: https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattac
- hmentspublic/a565dac5-f680-40ba-8aea-3a2d3193338c.pdf\nVideo: https://vime
- o.com/manage/videos/1253704632\nClerk page: https://chicityclerkelms.chica
- go.gov/Meeting/?meetingId=0220DEF4-DDE1-F111-84EA-001DD80AA3CC\nLast publi
- shed by Clerk: 2026-12-10 18:35 UTC
+ nSummary: https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingatta
+ chmentspublic/c7598040-4a05-4791-96a3-2bdac36282c2.pdf\nNotice: https://oc
+ cprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/a565da
+ c5-f680-40ba-8aea-3a2d3193338c.pdf\nVideo: https://vimeo.com/manage/videos
+ /1253704632\nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?mee
+ tingId=0220DEF4-DDE1-F111-84EA-001DD80AA3CC\nLast published by Clerk: 2026
+ -12-10 22:05 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=0220DEF4-DDE1-F
  111-84EA-001DD80AA3CC
 STATUS:CONFIRMED
@@ -396,21 +398,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:66ac58dc-bef4-f111-84eb-001dd803894a@chicityclerkelms.chicago.gov
-DTSTAMP:20261210T182006Z
-LAST-MODIFIED:20261210T182006Z
-SEQUENCE:3651500
-DTSTART:20261215T190000Z
-DTEND:20261215T210000Z
+DTSTAMP:20261210T221001Z
+LAST-MODIFIED:20261210T221001Z
+SEQUENCE:3651730
+DTSTART:20261215T170000Z
+DTEND:20261215T190000Z
 SUMMARY:Committee on License and Consumer Protection
 LOCATION:201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chicago\
  , IL 60602
 DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
  .blob.core.usgovcloudapi.net/meetingattachmentspublic/8694d0c8-bff4-f111-8
- 4eb-001dd803894a.pdf\nAgenda: https://occprodstoragev1.blob.core.usgovclou
- dapi.net/meetingattachmentspublic/843ba0cb-c5f4-f111-84eb-001dd80b58e5.pdf
- \nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=66AC
- 58DC-BEF4-F111-84EB-001DD803894A\nLast published by Clerk: 2026-12-10 18:2
- 0 UTC
+ 4eb-001dd803894a.pdf\nNotice: https://occprodstoragev1.blob.core.usgovclou
+ dapi.net/meetingattachmentspublic/578cfbde-d6f4-f111-84eb-001dd803894a.pdf
+ \nAgenda: https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingatta
+ chmentspublic/843ba0cb-c5f4-f111-84eb-001dd80b58e5.pdf\nClerk page: https:
+ //chicityclerkelms.chicago.gov/Meeting/?meetingId=66AC58DC-BEF4-F111-84EB-
+ 001DD803894A\nLast published by Clerk: 2026-12-10 22:10 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=66AC58DC-BEF4-F
  111-84EB-001DD803894A
 STATUS:CONFIRMED

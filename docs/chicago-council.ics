@@ -8,53 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:9d3b8797-cfe2-f111-84ea-001dd80aa3cc@chicityclerkelms.chicago.gov
-DTSTAMP:20261201T200003Z
-LAST-MODIFIED:20261201T200003Z
-SEQUENCE:3638640
-DTSTART:20261201T190000Z
-DTEND:20261201T210000Z
-SUMMARY:Committee on Police and Fire
-LOCATION:Room 201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chi
- cago\, IL 60602
-DESCRIPTION:Status: Scheduled & Published\nWritten Public Comment Deadline:
-  November 30\, 2026\, 5:00 PM\nNotice: https://occprodstoragev1.blob.core.
- usgovcloudapi.net/meetingattachmentspublic/7f8e03ea-0c66-459e-98e8-8c3cbbd
- 486ca.pdf\nAgenda: https://occprodstoragev1.blob.core.usgovcloudapi.net/me
- etingattachmentspublic/057e7896-29c1-4956-9cc7-2d3bed16010e.pdf\nVideo: ht
- tps://vimeo.com/showcase/9823060?video=1251442117\nClerk page: https://chi
- cityclerkelms.chicago.gov/Meeting/?meetingId=9D3B8797-CFE2-F111-84EA-001DD
- 80AA3CC\nLast published by Clerk: 2026-12-01 20:00 UTC
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9D3B8797-CFE2-F
- 111-84EA-001DD80AA3CC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:08a631b6-4fe7-f111-84e9-001dd80aa3cc@chicityclerkelms.chicago.gov
-DTSTAMP:20261201T212503Z
-LAST-MODIFIED:20261201T212503Z
-SEQUENCE:3638725
-DTSTART:20261201T193000Z
-DTEND:20261201T213000Z
-SUMMARY:Committee on Special Events\, Cultural Affairs and Recreation
-LOCATION:201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chicago\
- , IL 60602
-DESCRIPTION:Status: Scheduled & Published\nAgenda: https://occprodstoragev1
- .blob.core.usgovcloudapi.net/meetingattachmentspublic/e47d637a-35e8-f111-8
- 4e9-001dd80aa3cc.pdf\nSummary: https://occprodstoragev1.blob.core.usgovclo
- udapi.net/meetingattachmentspublic/8f18e139-cded-f111-84e9-001dd80aa3cc.pd
- f\nNotice: https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingatt
- achmentspublic/d3faeb5e-50e7-f111-84e9-001dd80fda55.pdf\nVideo: https://vi
- meo.com/showcase/8928541?video=1247710460\nClerk page: https://chicitycler
- kelms.chicago.gov/Meeting/?meetingId=08A631B6-4FE7-F111-84E9-001DD80AA3CC\
- nLast published by Clerk: 2026-12-01 21:25 UTC
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=08A631B6-4FE7-F
- 111-84E9-001DD80AA3CC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:110e3cf4-d3e8-f111-84e9-001dd80efcf5@chicityclerkelms.chicago.gov
 DTSTAMP:20261203T171502Z
 LAST-MODIFIED:20261203T171502Z
@@ -313,9 +266,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e47d115d-3de4-f111-84ea-001dd80aa3cc@chicityclerkelms.chicago.gov
-DTSTAMP:20261210T180011Z
-LAST-MODIFIED:20261210T180011Z
-SEQUENCE:3651480
+DTSTAMP:20261215T205002Z
+LAST-MODIFIED:20261215T205002Z
+SEQUENCE:3658850
 DTSTART:20261215T160000Z
 DTEND:20261215T180000Z
 SUMMARY:Committee on Zoning\, Landmarks and Building Standards
@@ -325,9 +278,12 @@ DESCRIPTION:Status: Scheduled & Published\nWritten Public Comment Deadline:
   December 14\, 2026\, 8:00 AM\nAgenda: https://occprodstoragev1.blob.core.
  usgovcloudapi.net/meetingattachmentspublic/d6846e4b-7588-47c0-bcb8-6d42462
  57dfa.pdf\nNotice: https://occprodstoragev1.blob.core.usgovcloudapi.net/me
- etingattachmentspublic/09fa7693-da96-444e-8a4a-9fb6d4ce2dcc.pdf\nClerk pag
- e: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E47D115D-3DE4-F
- 111-84EA-001DD80AA3CC\nLast published by Clerk: 2026-12-10 18:00 UTC
+ etingattachmentspublic/09fa7693-da96-444e-8a4a-9fb6d4ce2dcc.pdf\nSummary: 
+ https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspub
+ lic/317ace91-f048-4bef-939e-3e346679345b.pdf\nVideo: https://vimeo.com/sho
+ wcase/8928576?video=1255254903\nClerk page: https://chicityclerkelms.chica
+ go.gov/Meeting/?meetingId=E47D115D-3DE4-F111-84EA-001DD80AA3CC\nLast publi
+ shed by Clerk: 2026-12-15 20:50 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E47D115D-3DE4-F
  111-84EA-001DD80AA3CC
 STATUS:CONFIRMED
@@ -335,9 +291,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:983c0ad7-64ef-f111-84e9-001dd80aa3cc@chicityclerkelms.chicago.gov
-DTSTAMP:20261212T011501Z
-LAST-MODIFIED:20261212T011501Z
-SEQUENCE:3653355
+DTSTAMP:20261215T220501Z
+LAST-MODIFIED:20261215T220501Z
+SEQUENCE:3658925
 DTSTART:20261215T161500Z
 DTEND:20261215T181500Z
 SUMMARY:Committee on Workforce Development
@@ -349,9 +305,10 @@ DESCRIPTION:Status: Scheduled & Published\nWritten Public Comment Deadline:
  fa.pdf\nAgenda: https://occprodstoragev1.blob.core.usgovcloudapi.net/meeti
  ngattachmentspublic/6e28f063-596d-445b-b166-2905d8566460.pdf\nNotice: http
  s://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/
- f6f631d4-05bb-42b0-962f-3543c3f84a3a.pdf\nClerk page: https://chicityclerk
- elms.chicago.gov/Meeting/?meetingId=983C0AD7-64EF-F111-84E9-001DD80AA3CC\n
- Last published by Clerk: 2026-12-12 01:15 UTC
+ f6f631d4-05bb-42b0-962f-3543c3f84a3a.pdf\nVideo: https://vimeo.com/showcas
+ e/8928568?video=1254316876\nClerk page: https://chicityclerkelms.chicago.g
+ ov/Meeting/?meetingId=983C0AD7-64EF-F111-84E9-001DD80AA3CC\nLast published
+  by Clerk: 2026-12-15 22:05 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=983C0AD7-64EF-F
  111-84E9-001DD80AA3CC
 STATUS:CONFIRMED
@@ -359,9 +316,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:66ac58dc-bef4-f111-84eb-001dd803894a@chicityclerkelms.chicago.gov
-DTSTAMP:20261211T212501Z
-LAST-MODIFIED:20261211T212501Z
-SEQUENCE:3653125
+DTSTAMP:20261215T214503Z
+LAST-MODIFIED:20261215T214503Z
+SEQUENCE:3658905
 DTSTART:20261215T170000Z
 DTEND:20261215T190000Z
 SUMMARY:Committee on License and Consumer Protection
@@ -371,12 +328,15 @@ DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
  .blob.core.usgovcloudapi.net/meetingattachmentspublic/8694d0c8-bff4-f111-8
  4eb-001dd803894a.pdf\nNotice: https://occprodstoragev1.blob.core.usgovclou
  dapi.net/meetingattachmentspublic/578cfbde-d6f4-f111-84eb-001dd803894a.pdf
- \nAgenda: https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingatta
- chmentspublic/843ba0cb-c5f4-f111-84eb-001dd80b58e5.pdf\nAgenda: https://oc
- cprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/eda1bb
- 7a-af31-42a4-a88e-6f1a8e799414.pdf\nClerk page: https://chicityclerkelms.c
- hicago.gov/Meeting/?meetingId=66AC58DC-BEF4-F111-84EB-001DD803894A\nLast p
- ublished by Clerk: 2026-12-11 21:25 UTC
+ \nSummary: https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingatt
+ achmentspublic/f78b863a-bed3-45eb-a167-0505bf4336bc.pdf\nAgenda: https://o
+ ccprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/843ba
+ 0cb-c5f4-f111-84eb-001dd80b58e5.pdf\nAgenda: https://occprodstoragev1.blob
+ .core.usgovcloudapi.net/meetingattachmentspublic/eda1bb7a-af31-42a4-a88e-6
+ f1a8e799414.pdf\nVideo: https://vimeo.com/showcase/8928556?video=125556230
+ 6\nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=66A
+ C58DC-BEF4-F111-84EB-001DD803894A\nLast published by Clerk: 2026-12-15 21:
+ 45 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=66AC58DC-BEF4-F
  111-84EB-001DD803894A
 STATUS:CONFIRMED
@@ -436,9 +396,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6e641cf7-3af3-f111-84eb-001dd80b58e5@chicityclerkelms.chicago.gov
-DTSTAMP:20261214T153502Z
-LAST-MODIFIED:20261214T153502Z
-SEQUENCE:3657095
+DTSTAMP:20261215T182005Z
+LAST-MODIFIED:20261215T182005Z
+SEQUENCE:3658700
 DTSTART:20261216T160000Z
 DTEND:20261216T200000Z
 SUMMARY:City Council
@@ -451,7 +411,7 @@ DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
  \nUnfinished Business: https://occprodstoragev1.blob.core.usgovcloudapi.ne
  t/meetingattachmentspublic/84c94baf-e9fe-4cfb-9b35-94e9c7a5cd02.pdf\nClerk
   page: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=6E641CF7-3A
- F3-F111-84EB-001DD80B58E5\nLast published by Clerk: 2026-12-14 15:35 UTC
+ F3-F111-84EB-001DD80B58E5\nLast published by Clerk: 2026-12-15 18:20 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=6E641CF7-3AF3-F
  111-84EB-001DD80B58E5
 STATUS:CONFIRMED
@@ -477,6 +437,27 @@ DESCRIPTION:Status: Cancelled\nWritten Public Comments Deadline: December 1
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5D0B2052-6EEE-F
  111-84E9-001DD80AA3CC
 STATUS:CANCELLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b5aa8ae-94f8-f111-a2d0-001dd800cf87@chicityclerkelms.chicago.gov
+DTSTAMP:20261215T144003Z
+LAST-MODIFIED:20261215T144003Z
+SEQUENCE:3658480
+DTSTART:20261221T170000Z
+DTEND:20261221T190000Z
+SUMMARY:Committee on Finance
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+DESCRIPTION:Status: Scheduled & Published\nWritten Public Comment Deadline:
+  December 18\, 2026\, 11:00 AM\nNotice: https://occprodstoragev1.blob.core
+ .usgovcloudapi.net/meetingattachmentspublic/63e8d4dc-94f8-f111-a2ce-001dd8
+ 00dbb0.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?meet
+ ingId=1B5AA8AE-94F8-F111-A2D0-001DD800CF87\nLast published by Clerk: 2026-
+ 12-15 14:40 UTC
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=1B5AA8AE-94F8-F
+ 111-A2D0-001DD800CF87
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

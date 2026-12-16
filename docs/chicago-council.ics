@@ -8,31 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:110e3cf4-d3e8-f111-84e9-001dd80efcf5@chicityclerkelms.chicago.gov
-DTSTAMP:20261203T171502Z
-LAST-MODIFIED:20261203T171502Z
-SEQUENCE:3641355
-DTSTART:20261202T160000Z
-DTEND:20261202T200000Z
-SUMMARY:City Council
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-DESCRIPTION:Status: Scheduled & Published\nSpecial Meeting for reception of
-  new council introductions and committee referrals and for consideration o
- f various referenda introductions to be placed on February 2027 ballot\nAg
- enda: https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachme
- ntspublic/cdaceb46-f459-4e71-861f-7d52e3083379.pdf\nNotice: https://occpro
- dstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/8fb7da51-2
- 539-439d-8f65-573c84495d2b.pdf\nVideo: https://vimeo.com/showcase/citycoun
- cil?video=1251798739\nClerk page: https://chicityclerkelms.chicago.gov/Mee
- ting/?meetingId=110E3CF4-D3E8-F111-84E9-001DD80EFCF5\nLast published by Cl
- erk: 2026-12-03 17:15 UTC
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=110E3CF4-D3E8-F
- 111-84E9-001DD80EFCF5
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cadc36ce-69e7-f111-84e9-001dd80aa3cc@chicityclerkelms.chicago.gov
 DTSTAMP:20261130T200003Z
 LAST-MODIFIED:20261130T200003Z

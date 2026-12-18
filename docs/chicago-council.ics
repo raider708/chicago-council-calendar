@@ -512,6 +512,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:adb72886-fafa-f111-a2d0-001dd80b58e5@chicityclerkelms.chicago.gov
+DTSTAMP:20261218T160004Z
+LAST-MODIFIED:20261218T160004Z
+SEQUENCE:3662880
+DTSTART:20270111T163000Z
+DTEND:20270111T183000Z
+SUMMARY:Committee on Pedestrian and Traffic Safety
+LOCATION:201A\, 2nd Floor\, City Hall\, 121 North LaSalle Street - Chicago\
+ , IL 60602
+DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
+ .blob.core.usgovcloudapi.net/meetingattachmentspublic/ebfbb72f-fbfa-f111-a
+ 2d0-001dd80b58e5.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Mee
+ ting/?meetingId=ADB72886-FAFA-F111-A2D0-001DD80B58E5\nLast published by Cl
+ erk: 2026-12-18 16:00 UTC
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=ADB72886-FAFA-F
+ 111-A2D0-001DD80B58E5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:3220b252-41fa-f111-a2ce-001dd800dbb0@chicityclerkelms.chicago.gov
 DTSTAMP:20261217T185002Z
 LAST-MODIFIED:20261217T185002Z

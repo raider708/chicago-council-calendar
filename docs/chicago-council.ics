@@ -8,28 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:898baf5a-97c8-f111-aaae-001dd803847b@chicityclerkelms.chicago.gov
-DTSTAMP:20261210T154535Z
-LAST-MODIFIED:20261210T154535Z
-SEQUENCE:3651345
-DTSTART:20261208T160000Z
-DTEND:20261208T200000Z
-SUMMARY:City Council
-LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
- treet - Chicago\, IL 60602
-DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
- .blob.core.usgovcloudapi.net/meetingattachmentspublic/3941d1cb-97c8-f111-a
- aae-001dd803894a.pdf\nAgenda: https://occprodstoragev1.blob.core.usgovclou
- dapi.net/meetingattachmentspublic/e3cbd390-4ad8-477f-8253-19e193a0e00f.pdf
- \nVideo: https://vimeo.com/manage/videos/1253344851\nClerk page: https://c
- hicityclerkelms.chicago.gov/Meeting/?meetingId=898BAF5A-97C8-F111-AAAE-001
- DD803847B\nLast published by Clerk: 2026-12-10 15:45 UTC
-URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=898BAF5A-97C8-F
- 111-AAAE-001DD803847B
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:93d04c47-98c8-f111-aaae-001dd803847b@chicityclerkelms.chicago.gov
 DTSTAMP:20261208T212502Z
 LAST-MODIFIED:20261208T212502Z
@@ -425,9 +403,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:98aced91-7df9-f111-a2ce-001dd800dbb0@chicityclerkelms.chicago.gov
-DTSTAMP:20261216T184009Z
-LAST-MODIFIED:20261216T184009Z
-SEQUENCE:3660160
+DTSTAMP:20261222T155502Z
+LAST-MODIFIED:20261222T155502Z
+SEQUENCE:3668635
 DTSTART:20261224T160000Z
 DTEND:20261224T200000Z
 SUMMARY:City Council
@@ -435,9 +413,11 @@ LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
  .blob.core.usgovcloudapi.net/meetingattachmentspublic/35f063a2-7ff9-f111-a
- 2ce-001dd800dbb0.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Mee
- ting/?meetingId=98ACED91-7DF9-F111-A2CE-001DD800DBB0\nLast published by Cl
- erk: 2026-12-16 18:40 UTC
+ 2ce-001dd800dbb0.pdf\nAgenda: https://occprodstoragev1.blob.core.usgovclou
+ dapi.net/meetingattachmentspublic/cfc35ec2-c6ef-42a4-acdd-d2ecd73736d7.pdf
+ \nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=98AC
+ ED91-7DF9-F111-A2CE-001DD800DBB0\nLast published by Clerk: 2026-12-22 15:5
+ 5 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=98ACED91-7DF9-F
  111-A2CE-001DD800DBB0
 STATUS:CONFIRMED
@@ -521,6 +501,27 @@ DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
  erk: 2026-12-18 16:30 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=ADB72886-FAFA-F
  111-A2D0-001DD80B58E5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01fca74e-13fe-f111-a2d0-001dd803894a@chicityclerkelms.chicago.gov
+DTSTAMP:20261222T143002Z
+LAST-MODIFIED:20261222T143002Z
+SEQUENCE:3668550
+DTSTART:20270112T160000Z
+DTEND:20270112T180000Z
+SUMMARY:Committee on Finance
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+DESCRIPTION:Status: Scheduled & Published\nWritten Public Comment Deadline:
+  January 11\, 2026\, 10:00 AM\nNotice: https://occprodstoragev1.blob.core.
+ usgovcloudapi.net/meetingattachmentspublic/917b1788-13fe-f111-a2d0-001dd80
+ efcf5.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?meeti
+ ngId=01FCA74E-13FE-F111-A2D0-001DD803894A\nLast published by Clerk: 2026-1
+ 2-22 14:30 UTC
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=01FCA74E-13FE-F
+ 111-A2D0-001DD803894A
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

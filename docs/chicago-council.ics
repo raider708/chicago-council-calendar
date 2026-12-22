@@ -334,9 +334,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:99c042be-7cf9-f111-a2ce-001dd800dbb0@chicityclerkelms.chicago.gov
-DTSTAMP:20261221T191501Z
-LAST-MODIFIED:20261221T191501Z
-SEQUENCE:3667395
+DTSTAMP:20261222T204001Z
+LAST-MODIFIED:20261222T204001Z
+SEQUENCE:3668920
 DTSTART:20261222T160000Z
 DTEND:20261222T200000Z
 SUMMARY:City Council
@@ -349,7 +349,7 @@ DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
  90cbff7a7.pdf\nAgenda: https://occprodstoragev1.blob.core.usgovcloudapi.ne
  t/meetingattachmentspublic/264b8b4f-e3cb-4cbb-946b-c5b92ff266ec.pdf\nClerk
   page: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=99C042BE-7C
- F9-F111-A2CE-001DD800DBB0\nLast published by Clerk: 2026-12-21 19:15 UTC
+ F9-F111-A2CE-001DD800DBB0\nLast published by Clerk: 2026-12-22 20:40 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=99C042BE-7CF9-F
  111-A2CE-001DD800DBB0
 STATUS:CONFIRMED
@@ -381,9 +381,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9b86d724-7df9-f111-a2ce-001dd800dbb0@chicityclerkelms.chicago.gov
-DTSTAMP:20261221T205001Z
-LAST-MODIFIED:20261221T205001Z
-SEQUENCE:3667490
+DTSTAMP:20261222T185502Z
+LAST-MODIFIED:20261222T185502Z
+SEQUENCE:3668815
 DTSTART:20261223T160000Z
 DTEND:20261223T200000Z
 SUMMARY:City Council
@@ -394,8 +394,8 @@ DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
  2ce-001dd800dbb0.pdf\nAgenda: https://occprodstoragev1.blob.core.usgovclou
  dapi.net/meetingattachmentspublic/36277eaf-1531-49ef-a66a-ab9281fa43f5.pdf
  \nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9B86
- D724-7DF9-F111-A2CE-001DD800DBB0\nLast published by Clerk: 2026-12-21 20:5
- 0 UTC
+ D724-7DF9-F111-A2CE-001DD800DBB0\nLast published by Clerk: 2026-12-22 18:5
+ 5 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9B86D724-7DF9-F
  111-A2CE-001DD800DBB0
 STATUS:CONFIRMED
@@ -522,6 +522,47 @@ DESCRIPTION:Status: Scheduled & Published\nWritten Public Comment Deadline:
  2-22 14:30 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=01FCA74E-13FE-F
  111-A2D0-001DD803894A
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ebe7ecf-2cfe-f111-a2d0-001dd803894a@chicityclerkelms.chicago.gov
+DTSTAMP:20261222T173502Z
+LAST-MODIFIED:20261222T173502Z
+SEQUENCE:3668735
+DTSTART:20270113T160000Z
+DTEND:20270113T180000Z
+SUMMARY:Committee on Public Safety
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
+ .blob.core.usgovcloudapi.net/meetingattachmentspublic/b71a11ae-dcf6-4dbe-a
+ 42d-8d2a76e1a161.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Mee
+ ting/?meetingId=6EBE7ECF-2CFE-F111-A2D0-001DD803894A\nLast published by Cl
+ erk: 2026-12-22 17:35 UTC
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=6EBE7ECF-2CFE-F
+ 111-A2D0-001DD803894A
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:334754f4-38fe-f111-a2d0-001dd80b58e5@chicityclerkelms.chicago.gov
+DTSTAMP:20261222T190502Z
+LAST-MODIFIED:20261222T190502Z
+SEQUENCE:3668825
+DTSTART:20270113T173000Z
+DTEND:20270113T193000Z
+SUMMARY:Joint Committee: Public Safety\; Police and Fire
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+DESCRIPTION:Status: Scheduled & Published\nJOINT MEETING. Written public co
+ mment deadline: January 12\, 2027\, 11:30 AM\nVotes may be taken\nNotice: 
+ https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspub
+ lic/a2f6ccc4-22e2-4753-9448-3d6d8ad40051.pdf\nClerk page: https://chicityc
+ lerkelms.chicago.gov/Meeting/?meetingId=334754F4-38FE-F111-A2D0-001DD80B58
+ E5\nLast published by Clerk: 2026-12-22 19:05 UTC
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=334754F4-38FE-F
+ 111-A2D0-001DD80B58E5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

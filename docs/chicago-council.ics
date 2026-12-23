@@ -424,6 +424,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f843177d-59fe-f111-a2d0-001dd80b58e5@chicityclerkelms.chicago.gov
+DTSTAMP:20261222T225502Z
+LAST-MODIFIED:20261222T225502Z
+SEQUENCE:3669055
+DTSTART:20261228T153000Z
+DTEND:20261228T173000Z
+SUMMARY:Committee on Budget and Government Operations
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+DESCRIPTION:Status: Scheduled & Published\nWritten public comment deadline:
+   December 24\, 2026\,  9:00 AM  \nVotes may be taken.\nNotice: https://oc
+ cprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/1a31ea
+ bc-6a30-4615-900f-66f40daf8de5.pdf\nClerk page: https://chicityclerkelms.c
+ hicago.gov/Meeting/?meetingId=F843177D-59FE-F111-A2D0-001DD80B58E5\nLast p
+ ublished by Clerk: 2026-12-22 22:55 UTC
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=F843177D-59FE-F
+ 111-A2D0-001DD80B58E5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5c85e6af-7df9-f111-a2ce-001dd800dbb0@chicityclerkelms.chicago.gov
 DTSTAMP:20261216T184012Z
 LAST-MODIFIED:20261216T184012Z

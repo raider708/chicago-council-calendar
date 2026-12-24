@@ -418,6 +418,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e3f1e6e0-d6ff-f111-a2d0-001dd80b58e5@chicityclerkelms.chicago.gov
+DTSTAMP:20261224T214500Z
+LAST-MODIFIED:20261224T214500Z
+SEQUENCE:3671865
+DTSTART:20261228T170000Z
+DTEND:20261228T210000Z
+SUMMARY:City Council
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+DESCRIPTION:Status: Scheduled & Published\nSpecial Meeting\nNotice: https:/
+ /occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/2b5
+ ef28c-3cb8-4c42-80a3-976ed0caf397.pdf\nAgenda: https://occprodstoragev1.bl
+ ob.core.usgovcloudapi.net/meetingattachmentspublic/7b39cf66-dfab-4d34-a1c0
+ -d5d2f927a300.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Meetin
+ g/?meetingId=E3F1E6E0-D6FF-F111-A2D0-001DD80B58E5\nLast published by Clerk
+ : 2026-12-24 21:45 UTC
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=E3F1E6E0-D6FF-F
+ 111-A2D0-001DD80B58E5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5c85e6af-7df9-f111-a2ce-001dd800dbb0@chicityclerkelms.chicago.gov
 DTSTAMP:20261224T181001Z
 LAST-MODIFIED:20261224T181001Z
@@ -437,6 +459,28 @@ DESCRIPTION:Status: Scheduled & Published\nAgenda: https://occprodstoragev1
  001DD800DBB0\nLast published by Clerk: 2026-12-24 18:10 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5C85E6AF-7DF9-F
  111-A2CE-001DD800DBB0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9fbfbf41-d7ff-f111-a2d0-001dd80b58e5@chicityclerkelms.chicago.gov
+DTSTAMP:20261224T214504Z
+LAST-MODIFIED:20261224T214504Z
+SEQUENCE:3671865
+DTSTART:20261229T154500Z
+DTEND:20261229T194500Z
+SUMMARY:City Council
+LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
+ treet - Chicago\, IL 60602
+DESCRIPTION:Status: Scheduled & Published\nSpecial Meeting\nNotice: https:/
+ /occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/844
+ c8070-6bab-49e5-89c2-ae1a9cb1c37b.pdf\nAgenda: https://occprodstoragev1.bl
+ ob.core.usgovcloudapi.net/meetingattachmentspublic/2d57fe0b-f846-42aa-81a4
+ -2b5e1a2a63c0.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Meetin
+ g/?meetingId=9FBFBF41-D7FF-F111-A2D0-001DD80B58E5\nLast published by Clerk
+ : 2026-12-24 21:45 UTC
+URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9FBFBF41-D7FF-F
+ 111-A2D0-001DD80B58E5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -420,9 +420,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5c85e6af-7df9-f111-a2ce-001dd800dbb0@chicityclerkelms.chicago.gov
-DTSTAMP:20261228T213501Z
-LAST-MODIFIED:20261228T213501Z
-SEQUENCE:3677615
+DTSTAMP:20261229T022002Z
+LAST-MODIFIED:20261229T022002Z
+SEQUENCE:3677900
 DTSTART:20261228T180000Z
 DTEND:20261228T220000Z
 SUMMARY:City Council
@@ -436,7 +436,7 @@ DESCRIPTION:Status: Scheduled & Published\nAgenda: https://occprodstoragev1
  chmentspublic/2a6694ee-7ff9-f111-a2d0-001dd80efcf5.pdf\nVideo: https://vim
  eo.com/showcase/citycouncil?video=1258201733\nClerk page: https://chicityc
  lerkelms.chicago.gov/Meeting/?meetingId=5C85E6AF-7DF9-F111-A2CE-001DD800DB
- B0\nLast published by Clerk: 2026-12-28 21:35 UTC
+ B0\nLast published by Clerk: 2026-12-29 02:20 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5C85E6AF-7DF9-F
  111-A2CE-001DD800DBB0
 STATUS:CONFIRMED

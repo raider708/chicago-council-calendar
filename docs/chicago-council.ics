@@ -340,9 +340,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9fbfbf41-d7ff-f111-a2d0-001dd80b58e5@chicityclerkelms.chicago.gov
-DTSTAMP:20261228T151007Z
-LAST-MODIFIED:20261228T151007Z
-SEQUENCE:3677230
+DTSTAMP:20261229T212502Z
+LAST-MODIFIED:20261229T212502Z
+SEQUENCE:3679045
 DTSTART:20261229T154500Z
 DTEND:20261229T194500Z
 SUMMARY:City Council
@@ -355,7 +355,7 @@ DESCRIPTION:Status: Scheduled & Published\nSpecial Meeting for immediate co
  2-ae1a9cb1c37b.pdf\nAgenda: https://occprodstoragev1.blob.core.usgovclouda
  pi.net/meetingattachmentspublic/2d57fe0b-f846-42aa-81a4-2b5e1a2a63c0.pdf\n
  Clerk page: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9FBFBF
- 41-D7FF-F111-A2D0-001DD80B58E5\nLast published by Clerk: 2026-12-28 15:10 
+ 41-D7FF-F111-A2D0-001DD80B58E5\nLast published by Clerk: 2026-12-29 21:25 
  UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9FBFBF41-D7FF-F
  111-A2D0-001DD80B58E5
@@ -364,9 +364,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9c1f24ce-7df9-f111-a2ce-001dd800dbb0@chicityclerkelms.chicago.gov
-DTSTAMP:20261224T181007Z
-LAST-MODIFIED:20261224T181007Z
-SEQUENCE:3671650
+DTSTAMP:20261229T231002Z
+LAST-MODIFIED:20261229T231002Z
+SEQUENCE:3679150
 DTSTART:20261229T160000Z
 DTEND:20261229T200000Z
 SUMMARY:City Council
@@ -379,7 +379,7 @@ DESCRIPTION:Status: Scheduled & Published\nNotice: https://occprodstoragev1
  \nUnfinished Business: https://occprodstoragev1.blob.core.usgovcloudapi.ne
  t/meetingattachmentspublic/d236eede-bc30-4ac7-b27f-435500752dda.pdf\nClerk
   page: https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9C1F24CE-7D
- F9-F111-A2CE-001DD800DBB0\nLast published by Clerk: 2026-12-24 18:10 UTC
+ F9-F111-A2CE-001DD800DBB0\nLast published by Clerk: 2026-12-29 23:10 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=9C1F24CE-7DF9-F
  111-A2CE-001DD800DBB0
 STATUS:CONFIRMED

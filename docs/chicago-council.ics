@@ -356,20 +356,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:498cfa28-71fd-f111-a2d0-001dd803894a@chicityclerkelms.chicago.gov
-DTSTAMP:20261221T191002Z
-LAST-MODIFIED:20261221T191002Z
-SEQUENCE:3667390
+DTSTAMP:20261230T212504Z
+LAST-MODIFIED:20261230T212504Z
+SEQUENCE:3680485
 DTSTART:20270106T183000Z
 DTEND:20270106T203000Z
 SUMMARY:Committee on Housing and Real Estate
 LOCATION:City Council Chamber\, 2nd Floor\, City Hall\, 121 North LaSalle S
  treet - Chicago\, IL 60602
 DESCRIPTION:Status: Scheduled & Published\nWritten Public Comment Deadline:
-   January 5\, 2027\,  5:00 PM  \nVotes will be taken.\nNotice: https://occ
- prodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/1049edb
- 8-77c0-4f47-8eb6-23258f88b7a5.pdf\nClerk page: https://chicityclerkelms.ch
- icago.gov/Meeting/?meetingId=498CFA28-71FD-F111-A2D0-001DD803894A\nLast pu
- blished by Clerk: 2026-12-21 19:10 UTC
+   January 5\, 2027\,  5:00 PM  \nVotes will be taken.\nAgenda: https://occ
+ prodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/73c75c0
+ f-874b-4e4d-89f3-d352db5690ff.pdf\nNotice: https://occprodstoragev1.blob.c
+ ore.usgovcloudapi.net/meetingattachmentspublic/1049edb8-77c0-4f47-8eb6-232
+ 58f88b7a5.pdf\nClerk page: https://chicityclerkelms.chicago.gov/Meeting/?m
+ eetingId=498CFA28-71FD-F111-A2D0-001DD803894A\nLast published by Clerk: 20
+ 26-12-30 21:25 UTC
 URL:https://chicityclerkelms.chicago.gov/Meeting/?meetingId=498CFA28-71FD-F
  111-A2D0-001DD803894A
 STATUS:CONFIRMED
